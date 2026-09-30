@@ -7,7 +7,7 @@ using System.Text.Json.Nodes;
 
 namespace AIOrchestrator.API;
 
-/// <summary>ERP control for agent use: discover the data model, run EQL queries, create/update/delete records and manage many-to-many relations.
+/// <summary>Query and manage ERP business data: discover the data model, run queries, and create, update or delete records and many-to-many relations.
 /// Every operation runs as the configured ERP user, so the ERP's own permissions apply.
 /// Start with get_schema() to learn the entity and field names before querying or writing.</summary>
 public class ErpTool : BaseAgentTool
