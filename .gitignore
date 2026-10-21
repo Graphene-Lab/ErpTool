@@ -4,3 +4,8 @@ obj/
 *.suo
 .vs/
 TestResults/
+
+# local test scripts
+probe-bridge.ps1
+run-*.cmd
+tail-livetest.ps1
