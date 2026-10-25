@@ -10,6 +10,7 @@ namespace AIOrchestrator.API;
 /// <summary>Query and manage ERP business data: discover the data model, run queries, and create, update or delete records and many-to-many relations.
 /// Every operation runs as the configured ERP user, so the ERP's own permissions apply.
 /// Start with get_schema() to learn the entity and field names before querying or writing.</summary>
+[ToolPurpose(ToolPurpose.BusinessData)]
 public class ErpTool : BaseAgentTool
 {
     private static readonly HttpClient Http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
